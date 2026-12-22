@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Widget.Name" xml:space="preserve"><value>Music Pump</value></data>
+  <data name="Widget.Description" xml:space="preserve"><value>Flash tile colors on the beat of whatever this PC is playing.</value></data>
+  <data name="Widget.Title" xml:space="preserve"><value>Pulse</value></data>
+  <data name="Widget.BpmUnit" xml:space="preserve"><value>BPM</value></data>
+  <data name="Status.Sample" xml:space="preserve"><value>Sample data</value></data>
+  <data name="Status.Waiting" xml:space="preserve"><value>Waiting for audio</value></data>
+  <data name="Status.Listening" xml:space="preserve"><value>Listening for beats</value></data>
+  <data name="Status.NoDevice" xml:space="preserve"><value>No output device</value></data>
+  <data name="Status.Unavailable" xml:space="preserve"><value>Can't read system audio</value></data>
+  <data name="Card.Palette" xml:space="preserve"><value>Color palette</value></data>
+  <data name="Palette.Neon" xml:space="preserve"><value>Neon</value></data>
+  <data name="Palette.Sunset" xml:space="preserve"><value>Sunset</value></data>
+  <data name="Palette.Ice" xml:space="preserve"><value>Ice</value></data>
+  <data name="Palette.Custom" xml:space="preserve"><value>Custom</value></data>
+  <data name="Card.KickColor" xml:space="preserve"><value>Kick drum color</value></data>
+  <data name="Card.SnareColor" xml:space="preserve"><value>Snare color</value></data>
+  <data name="Card.HatColor" xml:space="preserve"><value>Hi-hat color</value></data>
+  <data name="Card.BaseColor" xml:space="preserve"><value>Idle tile color</value></data>
+  <data name="Card.Gain" xml:space="preserve"><value>Flash strength</value></data>
+  <data name="Card.GainHelp" xml:space="preserve"><value>Scales beat intensity before the flash color is mixed.</value></data>
+  <data name="Card.Glow" xml:space="preserve"><value>Glow</value></data>
+  <data name="Glow.Soft" xml:space="preserve"><value>Soft</value></data>
+  <data name="Glow.Standard" xml:space="preserve"><value>Standard</value></data>
+  <data name="Glow.Sharp" xml:space="preserve"><value>Sharp</value></data>
+  <data name="Card.ShowBpm" xml:space="preserve"><value>Show BPM</value></data>
+  <data name="Card.ShowMeters" xml:space="preserve"><value>Show band bars</value></data>
+  <data name="Card.ShowStatus" xml:space="preserve"><value>Show status hints</value></data>
+  <data name="Card.SuppressVocals" xml:space="preserve"><value>Suppress held vocal notes</value></data>
+  <data name="Card.ShowTitle" xml:space="preserve"><value>Show title</value></data>
+  <data name="Card.ShowBorder" xml:space="preserve"><value>Flashing border</value></data>
+  <data name="Card.BorderColor" xml:space="preserve"><value>Border color</value></data>
+  <data name="Card.BorderWidth" xml:space="preserve"><value>Border thickness</value></data>
+  <data name="Card.BorderRate" xml:space="preserve"><value>Border flash rate</value></data>
+  <data name="BorderRate.Beat" xml:space="preserve"><value>Every beat</value></data>
+  <data name="BorderRate.Odd" xml:space="preserve"><value>Odd beats (1, 3, 5…)</value></data>
+  <data name="BorderRate.Even" xml:space="preserve"><value>Even beats (2, 4, 6…)</value></data>
+  <data name="BorderRate.Drums" xml:space="preserve"><value>Drum hits (no cymbals)</value></data>
+  <data name="Card.FadeMs" xml:space="preserve"><value>Flash fade time (ms)</value></data>
+  <data name="Card.FadeMsHelp" xml:space="preserve"><value>How long a flash takes to fade to about a third of its peak, 60-600 ms. Applies to tile flashes and border pulses.</value></data>
+  <data name="Card.Title" xml:space="preserve"><value>Card title</value></data>
+  <data name="Card.Subtitle" xml:space="preserve"><value>Subtitle when locked</value></data>
+</root>

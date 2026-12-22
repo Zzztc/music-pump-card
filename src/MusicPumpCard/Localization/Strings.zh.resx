@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Widget.Name" xml:space="preserve"><value>音乐律动</value></data>
+  <data name="Widget.Description" xml:space="preserve"><value>随电脑正在播放的鼓点与节奏闪烁卡片颜色。</value></data>
+  <data name="Widget.Title" xml:space="preserve"><value>音乐律动</value></data>
+  <data name="Widget.BpmUnit" xml:space="preserve"><value>BPM</value></data>
+  <data name="Status.Sample" xml:space="preserve"><value>示例数据</value></data>
+  <data name="Status.Waiting" xml:space="preserve"><value>等待音频</value></data>
+  <data name="Status.Listening" xml:space="preserve"><value>聆听节奏中</value></data>
+  <data name="Status.NoDevice" xml:space="preserve"><value>未找到输出设备</value></data>
+  <data name="Status.Unavailable" xml:space="preserve"><value>无法读取系统音频</value></data>
+  <data name="Card.Palette" xml:space="preserve"><value>调色板</value></data>
+  <data name="Palette.Neon" xml:space="preserve"><value>霓虹</value></data>
+  <data name="Palette.Sunset" xml:space="preserve"><value>日落</value></data>
+  <data name="Palette.Ice" xml:space="preserve"><value>冰蓝</value></data>
+  <data name="Palette.Custom" xml:space="preserve"><value>自定义</value></data>
+  <data name="Card.KickColor" xml:space="preserve"><value>底鼓颜色</value></data>
+  <data name="Card.SnareColor" xml:space="preserve"><value>军鼓颜色</value></data>
+  <data name="Card.HatColor" xml:space="preserve"><value>镲片颜色</value></data>
+  <data name="Card.BaseColor" xml:space="preserve"><value>待机底色</value></data>
+  <data name="Card.Gain" xml:space="preserve"><value>闪烁强度</value></data>
+  <data name="Card.GainHelp" xml:space="preserve"><value>在混合闪烁颜色前放大鼓点强度。</value></data>
+  <data name="Card.Glow" xml:space="preserve"><value>辉光</value></data>
+  <data name="Glow.Soft" xml:space="preserve"><value>柔和</value></data>
+  <data name="Glow.Standard" xml:space="preserve"><value>标准</value></data>
+  <data name="Glow.Sharp" xml:space="preserve"><value>凌厉</value></data>
+  <data name="Card.ShowBpm" xml:space="preserve"><value>显示 BPM</value></data>
+  <data name="Card.ShowMeters" xml:space="preserve"><value>显示频段条</value></data>
+  <data name="Card.ShowStatus" xml:space="preserve"><value>显示状态提示</value></data>
+  <data name="Card.SuppressVocals" xml:space="preserve"><value>压制人声长音</value></data>
+  <data name="Card.ShowTitle" xml:space="preserve"><value>显示标题</value></data>
+  <data name="Card.ShowBorder" xml:space="preserve"><value>闪烁边框</value></data>
+  <data name="Card.BorderColor" xml:space="preserve"><value>边框颜色</value></data>
+  <data name="Card.BorderWidth" xml:space="preserve"><value>边框粗细</value></data>
+  <data name="Card.BorderRate" xml:space="preserve"><value>边框闪动节奏</value></data>
+  <data name="BorderRate.Beat" xml:space="preserve"><value>每拍</value></data>
+  <data name="BorderRate.Odd" xml:space="preserve"><value>奇数拍（1、3、5…）</value></data>
+  <data name="BorderRate.Even" xml:space="preserve"><value>偶数拍（2、4、6…）</value></data>
+  <data name="BorderRate.Drums" xml:space="preserve"><value>跟随鼓点（不含镲片）</value></data>
+  <data name="Card.FadeMs" xml:space="preserve"><value>闪烁衰减时长（毫秒）</value></data>
+  <data name="Card.FadeMsHelp" xml:space="preserve"><value>一次闪烁从高亮衰减到约三分之一所需的时间，60–600 毫秒，作用于色块闪烁与边框脉冲。</value></data>
+  <data name="Card.Title" xml:space="preserve"><value>卡片标题</value></data>
+  <data name="Card.Subtitle" xml:space="preserve"><value>锁定后显示的副标题</value></data>
+</root>

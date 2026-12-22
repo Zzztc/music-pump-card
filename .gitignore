@@ -1,0 +1,47 @@
+# Build output
+bin/
+obj/
+build/
+dist/
+out/
+publish/
+TestResults/
+*.trx
+coverage/
+
+# IDE and editor files
+.idea/
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.iml
+*.ipr
+*.iws
+*.sublime-workspace
+*.user
+*.suo
+*~
+*.swp
+*.swo
+
+# Logs and local state
+*.log
+logs/
+**/.macrodeck-dev-state/
+test-servers/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+._*
+.Trash-*
+
+# Locally packed Macro Deck SDK packages
+local-feed/*
+!local-feed/.gitkeep
